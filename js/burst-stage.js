@@ -279,14 +279,14 @@
 
   function createVideoElement(src) {
     const v = document.createElement("video");
-    if (src) v.src = src;
+    v.crossOrigin = "anonymous";
     v.loop = true;
     v.muted = true;
     v.playsInline = true;
     v.setAttribute("playsinline", "");
     v.setAttribute("webkit-playsinline", "");
     v.preload = "auto";
-    v.crossOrigin = "anonymous";
+    if (src) v.src = src;
     return v;
   }
 
@@ -718,17 +718,13 @@
     updateSlitGuides(layout, state.sideVisCurrent, state.parallaxCurrent, state.audioPulseSmooth);
 
     if (state.rendererType !== "webgl2" || !state.gl) return;
+    if (!vC || vC.readyState < 2) return;
+
     const gl = state.gl;
     const dpr = dom.canvas.width / Math.max(cssW, 1);
     const canvasW = dom.canvas.width;
     const canvasH = dom.canvas.height;
 
-    gl.disable(gl.SCISSOR_TEST);
-    gl.viewport(0, 0, canvasW, canvasH);
-    gl.clearColor(0.0, 0.0, 0.0, 1.0);
-    gl.clear(gl.COLOR_BUFFER_BIT);
-
-    if (!vC || vC.readyState < 2) return;
     if (!state.videoReady) {
       state.videoReady = true;
       if (dom.loadingVeil) dom.loadingVeil.classList.add("is-ready");
@@ -736,6 +732,11 @@
     }
 
     if (!uploadVideoTexture(gl, state.textures.center, vC)) return;
+
+    gl.disable(gl.SCISSOR_TEST);
+    gl.viewport(0, 0, canvasW, canvasH);
+    gl.clearColor(0.0, 0.0, 0.0, 1.0);
+    gl.clear(gl.COLOR_BUFFER_BIT);
     const texW = vC.videoWidth || 1080;
     const texH = vC.videoHeight || 1920;
     const maxBreath = (state.config.shaderParams && state.config.shaderParams.parallaxScaleMax) || 0.0055;
