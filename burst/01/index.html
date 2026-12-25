@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ja" data-title-ja="BURST 01 — D.sign" data-title-en="BURST 01 — D.sign">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<title>BURST 01 — D.sign</title>
+<meta name="description" content="BURST 01 (2026) — Images about looking and the trouble with wanting. Complete Web Stage by D.sign.">
+<link rel="icon" href="../../img/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://dsign.art/burst/01/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="D.sign">
+<meta property="og:title" content="BURST 01 — D.sign">
+<meta property="og:description" content="Images about looking and the trouble with wanting.">
+<meta property="og:url" content="https://dsign.art/burst/01/">
+<meta property="og:image" content="https://dsign.art/img/og-burst-01.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script>(()=>{const L=['ja','en'],r=document.documentElement;let s=null;try{s=localStorage.getItem('dsign-lang')}catch(e){}const q=new URLSearchParams(location.search).get('lang');const n=(navigator.language||'ja').toLowerCase();const l=L.includes(q)?q:L.includes(s)?s:n.startsWith('ja')?'ja':'en';r.dataset.lang=l;r.lang=l;if(L.includes(q)){try{localStorage.setItem('dsign-lang',q)}catch(e){}}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap">
+<link rel="stylesheet" href="../../css/mineral.css?v=20261225a">
+</head>
+<body class="is-standalone-stage mode-triptych is-muted">
+
+<header class="top-bar" style="background:linear-gradient(to bottom,rgba(0,0,0,0.62),rgba(0,0,0,0));backdrop-filter:none;-webkit-backdrop-filter:none;border-bottom-color:transparent;">
+  <a class="brand-mark" href="../../" aria-label="Back to D.sign">
+    <span style="font-family:var(--f-mono);font-size:12px;color:var(--ink-mid);">←</span>
+    <span>D.sign</span>
+  </a>
+  <div class="top-right">
+    <div class="lang-switch" role="group" aria-label="Language" style="border-left:0;padding-left:0;">
+      <button type="button" data-set="ja" aria-pressed="true">JP</button>
+      <button type="button" data-set="en" aria-pressed="false" lang="en">EN</button>
+    </div>
+  </div>
+</header>
+
+<main class="burst-stage-shell" aria-label="BURST 01 Complete Web Stage">
+  <div id="burst-stage-root" data-stage-context="standalone" data-burst-id="burst_01" data-manifest-url="../../data/bursts.json" style="position:absolute;inset:0;">
+    <div id="poster-backdrop" class="poster-backdrop" aria-hidden="true"></div>
+    <canvas id="stage-canvas" class="stage-canvas"></canvas>
+
+    <div id="slit-guides" class="slit-guides" aria-hidden="true">
+      <div id="slit-left" class="slit-hairline"></div>
+      <div id="slit-right" class="slit-hairline"></div>
+    </div>
+
+    <div id="loading-veil" class="loading-veil" role="status" aria-label="Loading">
+      <div class="loading-hairline"></div>
+    </div>
+
+    <div class="stage-caption stage-chrome">
+      <h1 id="stage-work-code" class="stage-work-code">BURST 01</h1>
+      <p class="stage-statement">
+        <span lang="en">Images about looking and the trouble with wanting.</span>
+        <span class="stage-statement-ja" data-l="ja">見ることと、欲しがることの厄介さについて。</span>
+      </p>
+      <p id="stage-hint" class="stage-hint" aria-live="polite"></p>
+    </div>
+
+    <nav class="control-bar stage-chrome" aria-label="Stage Controls">
+      <button id="btn-mode" class="ctrl-btn desktop-only" type="button" title="Toggle 3-Panel / Slit (3 / 1)">
+        <span class="ctrl-label" data-role="mode-label">3-PANEL</span>
+      </button>
+      <span class="ctrl-sep desktop-only" aria-hidden="true"></span>
+
+      <button id="btn-sound" class="ctrl-btn ctrl-sound" type="button" title="Toggle Sound (M or Click Stage)">
+        <span class="sound-dot" aria-hidden="true"></span>
+        <span class="ctrl-label" data-role="sound-label">SOUND OFF</span>
+      </button>
+      <span class="ctrl-sep" aria-hidden="true"></span>
+
+      <button id="btn-phase-mode" class="ctrl-btn" type="button" title="Cycle Phase Mode: BLOOM / LOCK / TRIAD / DRIFT (P)">
+        <span class="bloom-dot" id="bloom-dot" aria-hidden="true"></span>
+        <span class="ctrl-label" data-role="phase-mode-label">PHASE: BLOOM</span>
+      </button>
+      <span class="ctrl-sep desktop-only" aria-hidden="true"></span>
+
+      <button id="btn-fx" class="ctrl-btn desktop-only" type="button" title="Cycle Side Optics: CUDA / VOID / RAW (F)">
+        <span class="ctrl-label" data-role="fx-label">OPTICS: CUDA</span>
+      </button>
+      <span class="ctrl-sep desktop-only" aria-hidden="true"></span>
+
+      <button id="btn-desync" class="ctrl-btn desktop-only" type="button" title="Cycle Time Link: PHASE / SYNC / MICRO / ASYM (D)">
+        <span class="ctrl-label" data-role="desync-label">TIME: PHASE</span>
+      </button>
+      <span class="ctrl-sep" aria-hidden="true"></span>
+
+      <button id="btn-fullscreen" class="ctrl-btn" type="button" title="Toggle Fullscreen (Shift+F)">
+        <span class="ctrl-label" data-role="fs-label">FULLSCREEN</span>
+      </button>
+    </nav>
+  </div>
+</main>
+
+<script src="../../js/site.js?v=20261225a"></script>
+<script src="../../js/burst-shaders.js?v=20261225a"></script>
+<script src="../../js/burst-audio.js?v=20261225a"></script>
+<script src="../../js/burst-stage.js?v=20261225a"></script>
+<!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "1cde1b831ff942c08d394e0d74f6e7ad"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

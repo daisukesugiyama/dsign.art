@@ -1,77 +1,359 @@
 <!doctype html>
-<html lang="ja">
+<html lang="ja" data-title-ja="D.sign — BURST 01" data-title-en="D.sign — BURST 01">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>D.sign</title>
-<meta name="description" content="Images about looking and the trouble with wanting. D.sign（杉山 大介 / Daisuke Sugiyama）">
+<meta name="theme-color" content="#000000">
+<title>D.sign — BURST 01</title>
+<meta name="description" content="Images about looking and the trouble with wanting. D.sign (Daisuke Sugiyama).">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://dsign.art/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="D.sign">
-<meta property="og:title" content="D.sign">
-<meta property="og:description" content="見ることと、欲しがることの厄介さについて。Images about looking and the trouble with wanting.">
+<meta property="og:title" content="D.sign — BURST 01">
+<meta property="og:description" content="Images about looking and the trouble with wanting.">
 <meta property="og:url" content="https://dsign.art/">
-<meta property="og:image" content="https://dsign.art/torso/001/img/og.jpg">
+<meta property="og:image" content="https://dsign.art/img/og-burst-01.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="TORSO No.001（D.sign、2026）の部分。Detail of TORSO No.001 by D.sign (2026).">
 <meta name="twitter:card" content="summary_large_image">
-<script>(()=>{const L=['ja','en','zh'],r=document.documentElement;let s=null;try{s=localStorage.getItem('dsign-lang')}catch(e){}const q=new URLSearchParams(location.search).get('lang');const n=(navigator.language||'ja').toLowerCase();const l=L.includes(q)?q:L.includes(s)?s:n.startsWith('ja')?'ja':n.startsWith('zh')?'zh':'en';r.dataset.lang=l;r.lang=l==='zh'?'zh-Hans':l;if(L.includes(q)){try{localStorage.setItem('dsign-lang',q)}catch(e){}}})();</script>
+<script>(()=>{const L=['ja','en'],r=document.documentElement;let s=null;try{s=localStorage.getItem('dsign-lang')}catch(e){}const q=new URLSearchParams(location.search).get('lang');const n=(navigator.language||'ja').toLowerCase();const l=L.includes(q)?q:L.includes(s)?s:n.startsWith('ja')?'ja':'en';r.dataset.lang=l;r.lang=l;if(L.includes(q)){try{localStorage.setItem('dsign-lang',q)}catch(e){}}})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500&family=Zen+Kaku+Gothic+New:wght@400&family=Noto+Sans+SC:wght@400&display=swap">
-<style>
-/* The door. TORSO and DRIVER'S SEAT take turns (js/door.js picks one). TORSO opens on the torso at full
-   size and pulls back to the whole work on the wall, the same movement as the reels; DRIVER'S SEAT opens at
-   full size just before the slender tree, slides sideways the way the view goes by while one drives, and
-   pulls back while still moving. The first visit gets either one, every visit after that the other one.
-   A click anywhere goes in. */
-:root{--wall:#ebe9e6;--ink:#24211d;--ink-soft:#6c665e;color-scheme:light}
-html{touch-action:none}  /* the door never zooms or pans; a tap goes in */
-html,body{margin:0;height:100%;background:var(--wall) url(img/washi.jpg) 0 0/768px repeat;background-blend-mode:overlay;color:var(--ink)}
-body{overflow:hidden;font-family:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-html[data-lang="ja"] [data-l]:not([data-l="ja"]),html[data-lang="en"] [data-l]:not([data-l="en"]),html[data-lang="zh"] [data-l]:not([data-l="zh"]){display:none!important}
-.door{position:fixed;inset:0}
-.door-stage{position:absolute;inset:0}
-.door-static{display:none;position:absolute;left:7%;right:7%;top:12%;bottom:22%;width:86%;height:66%;object-fit:contain}
-.door.is-static .door-static{display:block}
-.enter{position:absolute;inset:0;z-index:4;display:block;color:inherit;text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
-.enter:focus-visible{outline:2px solid #1f6a7c;outline-offset:-6px}
-.mark{position:absolute;z-index:5;left:max(24px,3vw);top:calc(22px + env(safe-area-inset-top,0px));pointer-events:none;
-  font-family:"EB Garamond",Garamond,serif;font-weight:500;font-size:28px;line-height:1;letter-spacing:.02em}
-.mark .kd{margin-right:-.09em}.mark .kp{margin-right:-.04em}
-.label,.go,.line{position:absolute;z-index:5;margin:0;pointer-events:none;opacity:0;transition:opacity 1.2s ease}
-.label{font-family:"EB Garamond",Garamond,serif;font-size:17px;line-height:1.45;letter-spacing:.02em}
-.label span{display:block;font-size:15px;color:var(--ink-soft)}
-.go{font-size:14px;letter-spacing:.1em;text-align:right;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
-.line{left:0;right:0;bottom:calc(30px + env(safe-area-inset-bottom,0px));text-align:center;padding-inline:20px;
-  font-family:"EB Garamond",Garamond,serif;font-size:clamp(17px,1.7vw,22px);letter-spacing:.01em;color:var(--ink)}
-.door-done .label,.door-done .go,.door-done .line{opacity:1}
-.door-done .line{transition-delay:.5s}
-@media (prefers-reduced-motion:reduce){.label,.go,.line{transition:none}}
-</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/mineral.css?v=20261225a">
 </head>
-<body>
-<div class="door" data-door>
-  <div class="door-stage" aria-hidden="true"></div>
-  <img class="door-static" alt="">
-  <a class="enter" href="home.html" aria-label="D.sign に入る / Enter D.sign / 进入 D.sign"></a>
-  <span class="mark" aria-hidden="true"><span class="kd">D</span><span class="kp">.</span>sign</span>
-  <p class="label" aria-hidden="true"></p>
-  <p class="go" aria-hidden="true"><span data-l="ja">D.sign に入る</span><span data-l="en">Enter D.sign</span><span data-l="zh" lang="zh-Hans">进入 D.sign</span></p>
-  <p class="line" lang="en">Images about looking and the trouble with wanting.</p>
+<body class="has-hero-stage mode-triptych is-muted">
+
+<header class="top-bar">
+  <a class="brand-mark" href="#top" aria-label="D.sign">
+    <span class="brand-dot" aria-hidden="true"></span>
+    <span>D.sign</span>
+  </a>
+  <div class="top-right">
+    <nav class="top-nav" aria-label="Primary">
+      <a href="#burst">BURST</a>
+      <a href="#sound">SOUND</a>
+      <a href="#archive">ARCHIVE</a>
+      <a href="#profile">PROFILE</a>
+    </nav>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" data-set="ja" aria-pressed="true">JP</button>
+      <button type="button" data-set="en" aria-pressed="false" lang="en">EN</button>
+    </div>
+    <button type="button" id="menu-btn" class="menu-btn" aria-expanded="false" aria-controls="mobile-drawer">INDEX</button>
+  </div>
+</header>
+
+<div id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation">
+  <nav>
+    <a href="#burst">BURST <span>01</span></a>
+    <a href="#sound">SOUND <span>02</span></a>
+    <a href="#archive">ARCHIVE <span>03</span></a>
+    <a href="#profile">PROFILE <span>04</span></a>
+  </nav>
+  <div class="drawer-foot">
+    <a href="mailto:studio@dsign.art">studio@dsign.art</a>
+    <a href="https://x.com/dsign_raw" target="_blank" rel="noopener">X @dsign_raw</a>
+    <a href="https://www.instagram.com/dsign.raw/" target="_blank" rel="noopener">IG @dsign.raw</a>
+  </div>
 </div>
-<script src="js/vendor/openseadragon-5.0.1.min.js"></script>
-<script type="application/json" id="door-works">
-[
-  {"key": "torso", "dzi": "https://media.dsign.art/torso/001/tiles.dzi", "w": 10630, "h": 5950, "tx": 1890, "ty": 3150,
-   "still": "torso/001/img/whole-2400.jpg", "sw": 2400, "sh": 1343, "title": "TORSO No.001", "sub": "2026　90\u00a0×\u00a050.38\u00a0cm"},
-  {"key": "ds", "dzi": "https://media.dsign.art/drivers-seat/001/tiles.dzi", "w": 19152, "h": 9576, "tx": 10445, "ty": 4470, "move": "glide",
-   "still": "drivers-seat/001/img/whole-2400.jpg", "sw": 2400, "sh": 1200, "title": "DRIVER’S SEAT No.001", "sub": "2026　162.15\u00a0×\u00a081.08\u00a0cm"}
-]
-</script>
-<script src="js/door.js?v=20261109a"></script>
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1cde1b831ff942c08d394e0d74f6e7ad"}'></script><!-- End Cloudflare Web Analytics -->
+
+<!-- HERO: Immediate 100svh BURST 01 Complete Web Stage (v4 AV-Locked Phase + Silence Gravity) -->
+<section id="top" class="burst-stage-shell" aria-label="BURST 01 Exhibition Stage">
+  <div id="burst-stage-root" data-stage-context="hero" data-burst-id="burst_01" data-manifest-url="data/bursts.json" style="position:absolute;inset:0;">
+    <div id="poster-backdrop" class="poster-backdrop" aria-hidden="true"></div>
+    <canvas id="stage-canvas" class="stage-canvas"></canvas>
+
+    <div id="slit-guides" class="slit-guides" aria-hidden="true">
+      <div id="slit-left" class="slit-hairline"></div>
+      <div id="slit-right" class="slit-hairline"></div>
+    </div>
+
+    <div id="loading-veil" class="loading-veil" role="status" aria-label="Loading">
+      <div class="loading-hairline"></div>
+    </div>
+
+    <div class="stage-caption stage-chrome">
+      <h1 id="stage-work-code" class="stage-work-code">BURST 01</h1>
+      <p class="stage-statement">
+        <span lang="en">Images about looking and the trouble with wanting.</span>
+        <span class="stage-statement-ja" data-l="ja">見ることと、欲しがることの厄介さについて。</span>
+      </p>
+      <p id="stage-hint" class="stage-hint" aria-live="polite"></p>
+    </div>
+
+    <nav class="control-bar stage-chrome" aria-label="Stage Controls">
+      <button id="btn-mode" class="ctrl-btn desktop-only" type="button" title="Toggle 3-Panel / Slit (3 / 1)">
+        <span class="ctrl-label" data-role="mode-label">3-PANEL</span>
+      </button>
+      <span class="ctrl-sep desktop-only" aria-hidden="true"></span>
+
+      <button id="btn-sound" class="ctrl-btn ctrl-sound" type="button" title="Toggle Sound (M or Click Stage)">
+        <span class="sound-dot" aria-hidden="true"></span>
+        <span class="ctrl-label" data-role="sound-label">SOUND OFF</span>
+      </button>
+      <span class="ctrl-sep" aria-hidden="true"></span>
+
+      <button id="btn-phase-mode" class="ctrl-btn" type="button" title="Cycle Phase Mode: BLOOM / LOCK / TRIAD / DRIFT (P)">
+        <span class="bloom-dot" id="bloom-dot" aria-hidden="true"></span>
+        <span class="ctrl-label" data-role="phase-mode-label">PHASE: BLOOM</span>
+      </button>
+      <span class="ctrl-sep desktop-only" aria-hidden="true"></span>
+
+      <button id="btn-fx" class="ctrl-btn desktop-only" type="button" title="Cycle Side Optics: CUDA / VOID / RAW (F)">
+        <span class="ctrl-label" data-role="fx-label">OPTICS: CUDA</span>
+      </button>
+      <span class="ctrl-sep desktop-only" aria-hidden="true"></span>
+
+      <button id="btn-desync" class="ctrl-btn desktop-only" type="button" title="Cycle Time Link: PHASE / SYNC / MICRO / ASYM (D)">
+        <span class="ctrl-label" data-role="desync-label">TIME: PHASE</span>
+      </button>
+      <span class="ctrl-sep" aria-hidden="true"></span>
+
+      <button id="btn-fullscreen" class="ctrl-btn" type="button" title="Toggle Fullscreen (Shift+F)">
+        <span class="ctrl-label" data-role="fs-label">FULLSCREEN</span>
+      </button>
+    </nav>
+
+    <a class="scroll-cue stage-chrome" href="#burst">INDEX ↓</a>
+  </div>
+</section>
+
+<main class="site-main">
+
+  <!-- 01 / BURST -->
+  <section id="burst" class="band-section" aria-labelledby="h-burst">
+    <div class="band-inner">
+      <div class="sec-rail">
+        <p class="sec-index">01 / SERIES</p>
+        <h2 id="h-burst" class="sec-title">BURST</h2>
+        <p class="sec-sub">2026–<br>MOVING IMAGE &amp; PHASE SOUND</p>
+      </div>
+      <div class="burst-grid">
+        <a class="burst-card" href="burst/01/">
+          <div class="burst-card-media">
+            <img src="img/thumb-burst-01.jpg" alt="BURST 01" width="720" height="1280" loading="lazy">
+          </div>
+          <div class="burst-card-body">
+            <div>
+              <p class="card-kicker"><span class="live-pip" aria-hidden="true"></span>COMPLETE EDITION · 2026</p>
+              <h3 class="burst-card-title">BURST 01</h3>
+              <p class="burst-card-spec">
+                00:29 · 1080×1920 · 24fps<br>
+                3-Channel AV-Locked Phase Shift<br>
+                Black Mercury / Master / Vitreous Prism<br>
+                48kHz Lossless FLAC · Silence Gravity
+              </p>
+            </div>
+            <span class="card-cta">
+              <span data-l="ja">専用全画面ステージで開く →</span>
+              <span data-l="en" lang="en">OPEN DEDICATED STAGE →</span>
+            </span>
+          </div>
+        </a>
+
+        <div class="burst-card-slot" aria-label="Next BURST work slot">
+          <span class="slot-code">BURST 02</span>
+          <span class="slot-state">NEXT SPECIMEN · QUEUED</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 / SOUND -->
+  <section id="sound" class="band-section" aria-labelledby="h-sound">
+    <div class="band-inner">
+      <div class="sec-rail">
+        <p class="sec-index">02 / AUDIO</p>
+        <h2 id="h-sound" class="sec-title">SOUND</h2>
+        <p class="sec-sub">2026–</p>
+      </div>
+      <div class="sound-plate">
+        <span class="sound-plate-tag">IN LAB</span>
+        <div>
+          <p class="sound-plate-main">
+            <span data-l="ja">ジェネラティブ・ブレス・非再現的ミキシング — 新章構築中</span>
+            <span data-l="en" lang="en">Generative systems, breath &amp; non-repeatable spatial mix — in production.</span>
+          </p>
+          <p class="sound-plate-meta">BITWIG STUDIO · BREATH · HARDWARE SYNTHS · LIVE SIGNAL</p>
+        </div>
+        <span class="sound-plate-status">01 / PENDING</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 / ARCHIVE -->
+  <section id="archive" class="band-section" aria-labelledby="h-archive">
+    <div class="band-inner">
+      <div class="sec-rail">
+        <p class="sec-index">03 / EARLIER</p>
+        <h2 id="h-archive" class="sec-title">ARCHIVE</h2>
+        <p class="sec-sub">2021–2026<br>STILL WORKS &amp; EARLIER SOUND</p>
+      </div>
+      <div class="archive-grid">
+        <a class="archive-item" href="torso/001/">
+          <div class="archive-thumb">
+            <img src="torso/001/img/whole-960.jpg" alt="TORSO No.001" width="960" height="537" loading="lazy">
+            <span class="archive-badge">DEEP ZOOM · 1:1</span>
+          </div>
+          <div class="archive-meta">
+            <div class="archive-head">
+              <h3 class="archive-title">TORSO No.001</h3>
+              <span class="archive-year">2026</span>
+            </div>
+            <p class="archive-desc">90 × 50.38 cm · 10630 × 5950 px</p>
+          </div>
+        </a>
+
+        <a class="archive-item" href="torso/002/">
+          <div class="archive-thumb">
+            <img src="torso/002/img/whole-960.jpg" alt="TORSO No.002" width="960" height="534" loading="lazy">
+            <span class="archive-badge">DEEP ZOOM · 1:1</span>
+          </div>
+          <div class="archive-meta">
+            <div class="archive-head">
+              <h3 class="archive-title">TORSO No.002</h3>
+              <span class="archive-year">2026</span>
+            </div>
+            <p class="archive-desc">150.37 × 83.72 cm · 17760 × 9888 px</p>
+          </div>
+        </a>
+
+        <a class="archive-item" href="drivers-seat/001/">
+          <div class="archive-thumb">
+            <img src="drivers-seat/001/img/whole-960.jpg" alt="DRIVER’S SEAT No.001" width="960" height="480" loading="lazy">
+            <span class="archive-badge">DEEP ZOOM · 1:1</span>
+          </div>
+          <div class="archive-meta">
+            <div class="archive-head">
+              <h3 class="archive-title">DRIVER’S SEAT No.001</h3>
+              <span class="archive-year">2026</span>
+            </div>
+            <p class="archive-desc">162.15 × 81.08 cm · 19152 × 9576 px</p>
+          </div>
+        </a>
+
+        <a class="archive-item" href="archive/2021-2023/">
+          <div class="archive-thumb">
+            <img src="img/thumb-2021-2023.jpg" alt="2021–2023 UV Inkjet Works" width="480" height="480" loading="lazy">
+            <span class="archive-badge">10 WORKS</span>
+          </div>
+          <div class="archive-meta">
+            <div class="archive-head">
+              <h3 class="archive-title">2021–2023</h3>
+              <span class="archive-year">2021–2023</span>
+            </div>
+            <p class="archive-desc">
+              <span data-l="ja">UVインクジェット・帯・着物・アクリル箱</span>
+              <span data-l="en" lang="en">UV Inkjet on Obi, Kimono &amp; Acrylic Box</span>
+            </p>
+          </div>
+        </a>
+
+        <a class="archive-item" href="archive/submerged-room/">
+          <div class="archive-thumb">
+            <img src="img/thumb-submerged-room.jpg" alt="Submerged Room" width="480" height="480" loading="lazy">
+            <span class="archive-badge">AUDIO</span>
+          </div>
+          <div class="archive-meta">
+            <div class="archive-head">
+              <h3 class="archive-title">Submerged Room</h3>
+              <span class="archive-year">2026</span>
+            </div>
+            <p class="archive-desc">
+              <span data-l="ja">初期サウンド作品（単曲）</span>
+              <span data-l="en" lang="en">Earlier Sound Work (Single)</span>
+            </p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 / PROFILE -->
+  <section id="profile" class="band-section" aria-labelledby="h-profile">
+    <div class="band-inner">
+      <div class="sec-rail">
+        <p class="sec-index">04 / SUBJECT</p>
+        <h2 id="h-profile" class="sec-title">D.sign</h2>
+        <p class="sec-sub">Daisuke Sugiyama<br>Aichi, Japan</p>
+      </div>
+      <div class="profile-wrap">
+        <div class="profile-lead" data-l="ja">
+          <p class="is-primary">生身ではない鉱物や粘性物質だけで、人間の脳が勝手に欲情し、誤作動を起こす瞬間を作っている。</p>
+          <p>アーティスト。1995年から「見ること」のバグだけを掘ってきた。小4の緑内障宣告から、鉱山の水晶、和紙UV、リアルタイムCUDA、位相が剥がれ続ける音まで、使っている道具が変わっただけで、やっていることは一度も変わっていない。必要なら絵具も持つし、GPUコードも書くし、サックスも吹く。</p>
+        </div>
+
+        <div class="profile-lead" data-l="en" lang="en">
+          <p class="is-primary">Building moments where non-living matter — minerals, viscous fluids, light — triggers involuntary desire and perceptual glitch.</p>
+          <p>Artist. Since 1995, I have only ever dug into the bug of looking. From a childhood glaucoma diagnosis to raw quartz, UV inkjet on washi, real-time CUDA optics, and phase-drifting sound — the tools changed; the obsession never did. Pigment, GPU kernels, or a saxophone — whatever the work demands.</p>
+        </div>
+
+        <dl class="specimen-dl">
+          <div>
+            <dt>1995</dt>
+            <dd>
+              <span data-l="ja">自宅プリンターで最初の1枚を刷る。D.sign 始動。</span>
+              <span data-l="en" lang="en">First work printed on a home printer. D.sign begins.</span>
+            </dd>
+          </div>
+          <div>
+            <dt>EYES</dt>
+            <dd>
+              <span data-l="ja">9歳で緑内障宣告。「見える」ことは保証されていなかった。</span>
+              <span data-l="en" lang="en">Diagnosed with glaucoma at nine. Sight was never guaranteed.</span>
+            </dd>
+          </div>
+          <div>
+            <dt>MATTER</dt>
+            <dd>
+              <span data-l="ja">鉱山で掘った水晶とトパーズ、絵具、和紙、黒水銀、硝子、粘液。</span>
+              <span data-l="en" lang="en">Quartz, topaz, pigment, washi, black mercury, glass, fluid.</span>
+            </dd>
+          </div>
+          <div>
+            <dt>RIG</dt>
+            <dd>
+              <span data-l="ja">映像、音響、立体、自作GPUシェーダー、ローカル環境。</span>
+              <span data-l="en" lang="en">Visuals, sound, physical objects, custom GPU shaders, local lab.</span>
+            </dd>
+          </div>
+          <div>
+            <dt>SELECTED</dt>
+            <dd>
+              <span data-l="ja">個展「LENS」(2024)、「何処かまで、紡がれていく」(2023)、「死と平和」(2022) ／ FACE展 (SOMPO美術館, 2021) ／ 全日本アートサロン絵画大賞展 (国立新美術館, 2020)</span>
+              <span data-l="en" lang="en">Solo: LENS (2024), Myokoen Gallery (2023), Shi to Heiwa (2022) / Group: FACE 2021 (Sompo Museum, Tokyo), The National Art Center, Tokyo (2020)</span>
+            </dd>
+          </div>
+        </dl>
+
+        <div class="contact-row">
+          <a class="contact-link" href="mailto:studio@dsign.art">studio@dsign.art</a>
+          <a class="contact-link" href="https://x.com/dsign_raw" target="_blank" rel="noopener">X / @dsign_raw</a>
+          <a class="contact-link" href="https://www.instagram.com/dsign.raw/" target="_blank" rel="noopener">Instagram / @dsign.raw</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>© D.sign — Daisuke Sugiyama</span>
+    <ul class="footer-links">
+      <li><a href="mailto:studio@dsign.art">studio@dsign.art</a></li>
+      <li><a href="https://x.com/dsign_raw" target="_blank" rel="noopener">@dsign_raw</a></li>
+      <li><a href="https://www.instagram.com/dsign.raw/" target="_blank" rel="noopener">@dsign.raw</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="js/site.js?v=20261225a"></script>
+<script src="js/burst-shaders.js?v=20261225a"></script>
+<script src="js/burst-audio.js?v=20261225a"></script>
+<script src="js/burst-stage.js?v=20261225a"></script>
+<!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "1cde1b831ff942c08d394e0d74f6e7ad"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

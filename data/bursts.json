@@ -1,0 +1,52 @@
+{
+  "r2Origin": "https://media.dsign.art",
+  "localHosts": ["127.0.0.1", "localhost", "100.119.222.72"],
+  "works": [
+    {
+      "id": "burst_01",
+      "slug": "01",
+      "code": "01",
+      "title": "BURST 01",
+      "year": "2026",
+      "duration": "00:29",
+      "spec": "1080×1920 · 24fps · 3-Channel AV-Locked Phase",
+      "statement": "Images about looking and the trouble with wanting.",
+      "statementJa": "見ることと、欲しがることの厄介さについて。",
+      "r2Prefix": "https://media.dsign.art/burst/01",
+      "localPrefix": "/local-media/burst_01",
+      "files": {
+        "video": "center_web_1080x1920.mp4",
+        "leftVideo": "left_mercury_720x1280.mp4",
+        "rightVideo": "right_prism_720x1280.mp4",
+        "audio": "master_audio.flac",
+        "audioFallback": "master_audio.m4a",
+        "poster": "poster.jpg"
+      },
+      "thumb": "img/thumb-burst-01.jpg",
+      "defaults": {
+        "mode": "triptych",
+        "sideFx": "CUDA",
+        "desyncPreset": "PHASE",
+        "phaseMode": "BLOOM",
+        "muted": true,
+        "uiAutoHideMs": 3200,
+        "transitionMs": 450
+      },
+      "phaseShift": {
+        "initialMicroLeftRange": [0.20, 0.32],
+        "initialMicroRightRange": [0.26, 0.40],
+        "leftBaseRate": 0.9935,
+        "rightBaseRate": 1.0062,
+        "rateBreathDepth": 0.0024,
+        "bloomRampSec": 5.0
+      },
+      "silenceGravity": {
+        "enabled": true,
+        "fadeOutStartSec": 25.45,
+        "silenceStartSec": 26.55,
+        "silenceEndSec": 29.292,
+        "reentryEndSec": 0.85
+      }
+    }
+  ]
+}

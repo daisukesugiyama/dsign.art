@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="ja" data-title-ja="2021–2023 — D.sign ARCHIVE" data-title-en="2021–2023 — D.sign ARCHIVE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<title>2021–2023 — D.sign ARCHIVE</title>
+<meta name="description" content="2021–2023 UV inkjet works on obi, kimono, and acrylic boxes — D.sign Archive.">
+<link rel="icon" href="../../img/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://dsign.art/archive/2021-2023/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="D.sign">
+<meta property="og:title" content="2021–2023 — D.sign">
+<meta property="og:image" content="https://dsign.art/img/og-2021-2023.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script>(()=>{const L=['ja','en'],r=document.documentElement;let s=null;try{s=localStorage.getItem('dsign-lang')}catch(e){}const q=new URLSearchParams(location.search).get('lang');const n=(navigator.language||'ja').toLowerCase();const l=L.includes(q)?q:L.includes(s)?s:n.startsWith('ja')?'ja':'en';r.dataset.lang=l;r.lang=l;if(L.includes(q)){try{localStorage.setItem('dsign-lang',q)}catch(e){}}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap">
+<link rel="stylesheet" href="../../css/mineral.css?v=20261225a">
+<style>
+.arch-work { border-bottom: 1px solid var(--line); padding-bottom: 64px; margin-bottom: 64px; }
+.arch-work:last-child { border-bottom: 0; margin-bottom: 0; padding-bottom: 0; }
+.arch-stage { position: relative; width: 100%; height: min(74vh, 760px); min-height: 360px; background: #050608; border: 1px solid var(--line); overflow: hidden; touch-action: pan-y; user-select: none; }
+.arch-stage.c-walk { cursor: ew-resize; }
+.arch-stage.c-in { cursor: zoom-in; }
+.arch-stage.c-out { cursor: zoom-out; }
+.arch-layer { position: absolute; inset: 0; display: grid; place-items: center; }
+.arch-layer.front .row { display: flex; align-items: center; justify-content: center; gap: var(--gap, 24px); will-change: transform; }
+.arch-layer.front .plane { position: relative; overflow: hidden; box-shadow: 0 18px 46px rgba(0, 0, 0, 0.72); }
+.arch-layer.front .plane img { width: 100%; height: 100%; object-fit: cover; }
+.arch-layer.photo { opacity: 0; pointer-events: none; }
+.arch-layer.photo img { max-width: 88%; max-height: 86%; object-fit: contain; }
+.arch-layer.detail { opacity: 0; pointer-events: none; background: #000000; }
+.arch-layer.detail img { width: 100%; height: 100%; object-fit: cover; }
+.arch-layer.detail .count { position: absolute; right: 16px; bottom: 14px; font-family: var(--f-mono); font-size: 11px; letter-spacing: 0.16em; color: var(--ice); background: rgba(0, 0, 0, 0.72); border: 1px solid var(--line-mid); padding: 4px 8px; }
+.arch-walk { display: flex; align-items: center; gap: 14px; margin-top: 14px; font-family: var(--f-mono); font-size: 11px; letter-spacing: 0.14em; color: var(--ink-dim); }
+.arch-walk input[type="range"] { flex: 1 1 auto; appearance: none; height: 1px; background: var(--line-strong); outline: none; cursor: pointer; }
+.arch-walk input[type="range"]::-webkit-slider-thumb { appearance: none; width: 10px; height: 10px; background: var(--ice); border: 0; cursor: pointer; }
+.arch-walk input[type="range"]::-moz-range-thumb { width: 10px; height: 10px; background: var(--ice); border: 0; border-radius: 0; cursor: pointer; }
+.arch-cap { display: grid; grid-template-columns: minmax(180px, 280px) minmax(0, 1fr); gap: 20px 44px; margin-top: 24px; align-items: start; }
+.arch-cap h2 { margin: 0; font-size: 20px; font-weight: 400; letter-spacing: 0.06em; color: var(--ink); }
+.arch-cap h2 small { display: block; margin-top: 4px; font-family: var(--f-mono); font-size: 11px; letter-spacing: 0.14em; color: var(--ink-dim); }
+.arch-cap p { margin: 0 0 10px; font-size: 14px; line-height: 1.85; color: var(--ink-mid); max-width: 62ch; }
+.arch-spec-h { margin: 14px 0 4px; font-family: var(--f-mono); font-size: 11px; letter-spacing: 0.12em; color: var(--ink); }
+.arch-spec-note { margin: 6px 0 0; font-family: var(--f-mono); font-size: 11px; color: var(--ink-dim); }
+@media (max-width: 820px) {
+  .arch-cap { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .arch-stage { height: 62vh; }
+}
+</style>
+<script src="../../js/site.js?v=20261225a" defer></script>
+</head>
+<body>
+
+<header class="top-bar">
+  <a class="brand-mark" href="../../"><span class="brand-dot" aria-hidden="true"></span><span>D.sign</span></a>
+  <div class="top-right">
+    <nav class="top-nav">
+      <a href="../../#burst">BURST</a>
+      <a href="../../#sound">SOUND</a>
+      <a href="../../#archive" aria-current="page">ARCHIVE</a>
+      <a href="../../#profile">PROFILE</a>
+    </nav>
+    <div class="lang-switch">
+      <button type="button" data-set="ja" aria-pressed="true">JP</button>
+      <button type="button" data-set="en" aria-pressed="false" lang="en">EN</button>
+    </div>
+    <button type="button" id="menu-btn" class="menu-btn" aria-expanded="false" aria-controls="mobile-drawer">INDEX</button>
+  </div>
+</header>
+
+<div id="mobile-drawer" class="mobile-drawer">
+  <nav>
+    <a href="../../#burst">BURST <span>01</span></a>
+    <a href="../../#sound">SOUND <span>02</span></a>
+    <a href="../../#archive">ARCHIVE <span>03</span></a>
+    <a href="../../#profile">PROFILE <span>04</span></a>
+  </nav>
+  <div class="drawer-foot">
+    <a href="mailto:studio@dsign.art">studio@dsign.art</a>
+    <a href="https://x.com/dsign_raw" target="_blank" rel="noopener">X @dsign_raw</a>
+    <a href="https://www.instagram.com/dsign.raw/" target="_blank" rel="noopener">IG @dsign.raw</a>
+  </div>
+</div>
+
+<main class="site-main page-top-pad">
+  <div class="sub-crumb">
+    <span><a href="../../#archive">← ARCHIVE</a> / 2021–2023</span>
+    <span>10 PHYSICAL WORKS · UV INKJET</span>
+  </div>
+
+  <section class="band-section">
+    <div class="band-inner">
+      <div class="sec-rail">
+        <p class="sec-index">ARCHIVE / PHYSICAL</p>
+        <h1 class="sec-title">2021–2023</h1>
+        <p class="sec-sub">UV INKJET ON OBI, KIMONO &amp; ACRYLIC BOX</p>
+      </div>
+      <div>
+        <p class="work-prose" data-l="ja">UVインクジェットで帯と着物に「絵画」を刷っていた時期の作品群。カーソル左右移動（スマホはスワイプ）で立つ位置が変わり、クリックで細部へ寄る。</p>
+        <p class="work-prose" data-l="en" lang="en">UV inkjet works printed on real obi, kimono, and layered inside acrylic boxes. Move pointer horizontally (swipe on mobile) to shift viewing position; click to inspect details.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band-section">
+    <div style="max-width:var(--max-w);margin:0 auto;" id="works"></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>© D.sign — Daisuke Sugiyama</span>
+    <ul class="footer-links">
+      <li><a href="../../#archive">← ARCHIVE</a></li>
+      <li><a href="../submerged-room/">Submerged Room →</a></li>
+      <li><a href="mailto:studio@dsign.art">studio@dsign.art</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script>
+const TR = {
+  sorewa: ["Velveteen with a fukuro-obi laid on it; scanned and printed without covering all of the obi's pattern. The phoenix and flowers belong to the obi."],
+  tsunagari: ["A fukuro-obi laid on velveteen, almost buried under the print. The image on the verge of disappearing is intended."],
+  nagare: ["A fukuro-obi laid on velveteen, almost buried under the print. The image on the verge of disappearing is intended."],
+  dap: ["A whole Oshima-tsumugi kimono laid on a velvet-covered panel and printed directly with UV inkjet. The frame is part of the work.", "THE STRENGTH, THE FOOL, THE DEATH and THE HUNGED joined and recomposed. Scenes built in 3DCG, brushwork added in Corel Painter, composited in Photoshop."],
+  "raijin-fujin": ["RAIJIN and FUJIN, two works that together make KORIN. Printed on real obi."],
+  street: ["An acrylic box. The real obi is at the back and can be seen only from the side."],
+  sp1: ["A painting in oils on obi, 3D-scanned and processed digitally. The black shape is a selfie. The hand-painted picture itself is not shown."],
+  sp2: ["Obi 3D-scanned and recolored, with a 3D figure placed on it. Nothing real is there, yet it looks like obi."],
+  kaze: ["The real obi is at the back, seen through a hole cut in the paper, behind acrylic."],
+  nagamu: ["The real obi is at the back, seen through a hole cut in the paper, behind acrylic."]
+};
+const ENDS = { '横':'SIDE', '正面':'FRONT', '離れる':'FAR', '近く':'NEAR', '1枚':'ONE', '4枚':'FOUR' };
+const L2 = (ja, en) => ({ ja, en });
+const SAME = s => L2(s, s);
+const SPEC = { tech: L2('技法', 'MEDIUM'), size: L2('寸法', 'SIZE') };
+
+const WORKS = [
+  { id:'sorewa', title:'それはあった、今は。', year:'2021',
+    text:['別珍に袋帯を貼り、全体をスキャンして、帯の柄を全部は埋めずに刷った。鳳凰と花は帯の柄。'],
+    spec:[{rows:[['size', SAME('50 × 110 cm')]]}],
+    front:[{k:'sorewa',w:1309,h:2400,d:[{k:'sorewa-d1'}]}] },
+  { id:'tsunagari', title:'つながりの中でこそ', year:'2021',
+    text:['別珍に袋帯を貼り、刷りでほぼ埋める。像が消えかけているのは意図。'],
+    spec:[{rows:[['tech', L2('デジタル、UVインクジェット、袋帯、別珍、パネル','Digital, UV inkjet, fukuro-obi, velveteen, panel')],['size', SAME('81 × 47 cm')]]}],
+    front:[{k:'tsunagari',w:2400,h:1576,d:[{k:'nagare-d2'}]}] },
+  { id:'nagare', title:'流れ着いた先に', year:'2021',
+    text:['別珍に袋帯を貼り、刷りでほぼ埋める。像が消えかけているのは意図。'],
+    spec:[{rows:[['tech', L2('デジタル、UVインクジェット、袋帯、別珍、パネル','Digital, UV inkjet, fukuro-obi, velveteen, panel')],['size', SAME('81 × 47 cm')]]}],
+    front:[{k:'nagare',w:2400,h:1574,d:[{k:'nagare-d1'}]}] },
+  { id:'dap', title:'DEATH AND PEACE / 『死と平和』', year:'2022', mode:'assemble', ends:['1枚','4枚'],
+    text:['大島紬の着物一着をベルベット貼りのパネルに貼り、UVインクジェットで直接刷る。額も含めて一体の作品。','THE STRENGTH／THE FOOL／THE DEATH／THE HUNGED の4枚をつなげて再構成。3DCG、Corel Painter、Photoshop。'],
+    spec:[{name:SAME('THE STRENGTH / THE FOOL / THE DEATH / THE HUNGED'), rows:[['tech', L2('デジタル、UVインクジェット、リネン、パネル','Digital, UV inkjet, linen, panel')],['size', L2('各 81.3 × 97.5 cm','81.3 × 97.5 cm each')]]},
+          {name:SAME('DEATH AND PEACE'), rows:[['tech', L2('デジタル（3DCG, Corel Painter, Photoshop）、UVインクジェット、大島紬、ベルベット、パネル、額','Digital (3DCG, Corel Painter, Photoshop), UV inkjet, Oshima-tsumugi kimono, velvet, panel, frame')],['size', L2('F130号（額込 F150号）','F130 (F150 with frame)')]]}],
+    front:[{k:'strength',w:1551,h:1800,d:[{k:'strength-d1'}]},{k:'fool',w:1540,h:1800,d:[{k:'fool-d1'}]},{k:'death',w:1540,h:1800,d:[{k:'death-d1'}]},{k:'hunged',w:1542,h:1800,d:[{k:'hunged-d1'}]}],
+    photo:{k:'dap',w:1098,h:1280,plain:true,d:[{k:'dap-d1'},{k:'dap-d2'}]} },
+  { id:'raijin-fujin', title:'KORIN', year:'2023', mode:'step', ends:['離れる','近く'],
+    text:['RAIJIN と FUJIN の2点で KORIN。本物の帯の上に刷る。'],
+    spec:[{rows:[['tech', L2('デジタル、UVインクジェット、帯、パネル','Digital, UV inkjet, obi, panel')],['size', L2('RAIJIN 100 × 80.3 cm ＋ 間 ＋ FUJIN 100 × 80.3 cm','RAIJIN 100 × 80.3 cm + open interval + FUJIN 100 × 80.3 cm')]]}],
+    front:[{k:'raijin',w:2000,h:1667,d:[{k:'raijin-d1'}]},{k:'fujin',w:2000,h:1669,d:[{k:'fujin-d1'}]}],
+    photo:{k:'korin',w:2600,h:1317} },
+  { id:'street', title:'street at night', year:'2023', mode:'side', ends:['横','正面'],
+    text:['アクリルの箱。本物の帯は奥にあり、横からだけ見える。'],
+    spec:[{rows:[['tech', L2('デジタル（Corel Painter, Stable Diffusion, Blender, Photoshop）、UVインクジェット、アクリル板、帯、アクリルボックス、パネル','Digital, UV inkjet, acrylic sheet, obi, acrylic box, panel')],['size', SAME('68 × 68 × 5 cm')]]}],
+    front:[{k:'street-front',w:2400,h:2392}], photo:{k:'street-side'} },
+  { id:'sp1', title:'Self-portrait No1', year:'2023',
+    text:['帯の上に油絵具で描いた絵を立体スキャンし、デジタルで後処理。黒い形は自撮り写真。肉筆の絵そのものは展示しない。'],
+    spec:[{rows:[['tech', L2('デジタル（自撮り、自作の立体スキャン、Photoshop）、UVインクジェット、着物、パネル','Digital (selfie, 3D scan of mixed-media work, Photoshop), UV inkjet, kimono, panel')],['size', SAME('67 × 84 cm')]]}],
+    front:[{k:'sp1',w:1981,h:2400,d:[{k:'sp1-d1'}]}] },
+  { id:'sp2', title:'Self-portrait No2', year:'2023',
+    text:['帯を立体スキャンして色を変え、3Dの人物を乗せる。本物はないが、帯に見える。'],
+    spec:[{rows:[['size', L2('80.3 × 80.3 cm（額除く）','80.3 × 80.3 cm (unframed)')]]}],
+    front:[{k:'sp2',w:2400,h:2388,d:[{k:'sp2-d1'}]}] },
+  { id:'kaze', title:'カゼトイシ', year:'2023', mode:'side', ends:['横','正面'],
+    text:['本物の帯は奥にある。紙をくり抜いた穴から、アクリル越しに見える。'],
+    front:[{k:'kaze-front',w:1398,h:2400}], photo:{k:'kaze-side'} },
+  { id:'nagamu', title:'眺むれば', year:'2023', mode:'side', ends:['横','正面'],
+    text:['本物の帯は奥にある。紙をくり抜いた穴から、アクリル越しに見える。'],
+    front:[{k:'nagamu-front',w:1406,h:2400}], photo:{k:'nagamu-side'} }
+];
+
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const clamp = (v,a,b) => Math.min(b,Math.max(a,v));
+  const smooth = (a,b,x) => { const t = clamp((x-a)/(b-a),0,1); return t*t*(3-2*t); };
+  const src = k => `../../img/${k}.jpg`;
+  const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
+  const bi = (o, parent) => ['ja','en'].forEach(l => { const s = el('span'); s.dataset.l = l; if (l === 'en') s.lang = 'en'; s.textContent = o[l]; parent.append(s); });
+  const host = document.getElementById('works');
+  const items = [];
+
+  WORKS.forEach(W => {
+    const mode = W.mode || 'whole';
+    const sec = el('article', 'arch-work'); sec.id = W.id;
+    const stage = el('div', 'arch-stage'); stage.setAttribute('aria-label', W.title);
+    let photo = null;
+    if (W.photo) {
+      photo = el('div', 'arch-layer photo');
+      photo.append(Object.assign(new Image(), { src: src(W.photo.k), alt: W.title, decoding: 'async', loading: 'lazy' }));
+      stage.append(photo);
+    }
+    const front = el('div', 'arch-layer front');
+    const row = el('div', 'row'); front.append(row);
+    const planes = W.front.map(f => {
+      const pl = el('div', 'plane');
+      pl.append(Object.assign(new Image(), { src: src(f.k), alt: W.title, decoding: 'async', loading: 'lazy' }));
+      row.append(pl); return { el: pl, ...f };
+    });
+    stage.append(front);
+    const detail = el('div', 'arch-layer detail');
+    const dimg = new Image(); dimg.alt = `${W.title} detail`;
+    const count = el('span', 'count');
+    detail.append(dimg, count); stage.append(detail);
+    sec.append(stage);
+
+    let range = null;
+    if (mode !== 'whole') {
+      const walk = el('div', 'arch-walk');
+      range = el('input'); range.type = 'range'; range.min = 0; range.max = 1000; range.value = 0;
+      range.setAttribute('aria-label', `${W.title} viewing angle`);
+      const endLabel = j => { const w = el('span'); const v = W.ends[j]; w.innerHTML = `<span data-l="ja">${v}</span><span data-l="en" lang="en">${ENDS[v]}</span>`; return w; };
+      walk.append(endLabel(0), range, endLabel(1));
+      sec.append(walk);
+    }
+
+    const cap = el('div', 'arch-cap');
+    const h2 = el('h2'); h2.textContent = W.title;
+    const sm = el('small'); sm.textContent = W.year; h2.append(sm);
+    const txt = el('div');
+    const langs = { ja: W.text, en: TR[W.id] || [] };
+    for (const [l, arr] of Object.entries(langs)) {
+      arr.forEach(t => { const p = el('p'); p.dataset.l = l; if (l === 'en') p.lang = 'en'; p.textContent = t; txt.append(p); });
+    }
+    (W.spec || []).forEach(g => {
+      if (g.name) { const h = el('p', 'arch-spec-h'); bi(g.name, h); txt.append(h); }
+      const ul = el('ul', 'work-caption-list');
+      g.rows.forEach(([k, v]) => { const li = el('li'), b = el('b'), s = el('span'); bi(SPEC[k], b); bi(v, s); li.append(b, s); ul.append(li); });
+      txt.append(ul);
+    });
+    cap.append(h2, txt); sec.append(cap);
+    host.append(sec);
+
+    items.push({ W, mode, stage, row, planes, photo, detail, dimg, count, range, p:0, tp:0, n:0, tn:0, z:1, tz:1, ox:.5, oy:.5, tox:.5, toy:.5, list:null, li:0, zoomOnly:false, touch:false, visible:true, offs:[] });
+  });
+
+  function layout(it) {
+    const r = it.stage.getBoundingClientRect();
+    const narrow = r.width < 600;
+    const pad = narrow ? .88 : .82;
+    const gap = it.planes.length > 1 ? (narrow ? 8 : 24) : 0;
+    it.row.style.setProperty('--gap', gap + 'px');
+    const sumAr = it.planes.reduce((a,p) => a + p.w / p.h, 0);
+    const h = Math.min(r.height * pad, (r.width * pad - gap * (it.planes.length - 1)) / sumAr);
+    it.planes.forEach(p => { p.el.style.height = h + 'px'; p.el.style.width = (h * p.w / p.h) + 'px'; });
+    it.baseK = h / it.planes[0].h;
+    let x = 0; const total = h * sumAr + gap * (it.planes.length - 1);
+    it.offs = it.planes.map(p => { const w = h * p.w / p.h; const c = x + w / 2 - total / 2; x += w + gap; return c; });
+  }
+  const relayout = () => items.forEach(layout);
+  relayout(); addEventListener('resize', relayout);
+
+  const io = new IntersectionObserver(es => es.forEach(e => { const it = items.find(i => i.stage === e.target); if (it) it.visible = e.isIntersecting; }), { rootMargin: '200px' });
+  items.forEach(it => io.observe(it.stage));
+
+  function showDetail(it) { const d = it.list[it.li]; it.dimg.src = src(d.k); it.count.textContent = it.list.length > 1 ? `${it.li+1} / ${it.list.length}` : 'DETAIL'; }
+  function approach(it, plane, x, y) {
+    if (plane && plane.d && plane.d.length) { it.list = plane.d; it.li = 0; showDetail(it); it.tn = 1; it.zoomOnly = false; }
+    else { it.zoomOnly = true; it.tz = clamp(1 / it.baseK * .9, 2.2, 5); it.tox = x; it.toy = y; }
+  }
+  function step(it) {
+    if (it.zoomOnly) { it.zoomOnly = false; it.tz = 1; it.tox = it.toy = .5; return; }
+    if (it.li < it.list.length - 1) { it.li++; showDetail(it); }
+    else { it.tn = 0; it.list = null; }
+  }
+  const isNear = it => it.tn > 0 || it.zoomOnly;
+  function planeAt(it, cx) { let best = null, bd = 1e9; it.planes.forEach(p => { const r = p.el.getBoundingClientRect(); const d = Math.abs(cx - (r.left + r.width/2)); if (d < bd) { bd = d; best = p; } }); return best; }
+  function cursor(it) {
+    const c = it.stage.classList; c.remove('c-walk','c-in','c-out');
+    if (isNear(it)) c.add('c-out');
+    else if (it.p < .08 || (it.mode === 'assemble' && it.p > .92)) c.add('c-in');
+    else c.add('c-walk');
+  }
+
+  items.forEach(it => {
+    const st = it.stage; let tx = null, tp0 = 0, moved = false;
+    st.addEventListener('pointerdown', e => { tx = e.clientX; tp0 = it.tp; moved = false; });
+    st.addEventListener('pointermove', e => {
+      const r = st.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+      if (tx != null && Math.abs(e.clientX - tx) > 6) moved = true;
+      if (isNear(it)) { it.tox = clamp(x,0,1); it.toy = clamp(y,0,1); cursor(it); return; }
+      if (!it.range) { cursor(it); return; }
+      if (e.pointerType === 'mouse') it.tp = clamp((0.72 - x) / 0.56, 0, 1);
+      else if (tx != null) { it.tp = clamp(tp0 + (e.clientX - tx) / st.clientWidth * 2.7, 0, 1); it.touch = true; }
+      it.range.value = Math.round(it.tp * 1000);
+      cursor(it);
+    });
+    st.addEventListener('pointerup', e => {
+      const r = st.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+      if (!moved) {
+        if (isNear(it)) step(it);
+        else if (it.mode === 'assemble' && it.p > .92) approach(it, it.W.photo, x, y);
+        else if (it.p < .08) approach(it, planeAt(it, e.clientX), x, y);
+        cursor(it);
+      }
+      tx = null;
+    });
+    st.addEventListener('pointerleave', () => { tx = null; });
+    if (it.range) it.range.addEventListener('input', () => { if (isNear(it)) { it.tn = 0; it.list = null; it.zoomOnly = false; it.tz = 1; } it.tp = it.range.value / 1000; });
+    cursor(it);
+  });
+
+  function frame() {
+    items.forEach(it => {
+      if (!it.visible) return;
+      const k = reduce ? 1 : (it.touch ? .2 : .09), k2 = reduce ? 1 : .12;
+      it.p += (it.tp - it.p) * k; it.n += (it.tn - it.n) * k2; it.z += (it.tz - it.z) * k2;
+      it.ox += (it.tox - it.ox) * k2; it.oy += (it.toy - it.oy) * k2;
+      const p = it.p, n = it.n;
+      let rowT = '', fo = 1, po = 0, ps = 1;
+      if (it.mode === 'side') { rowT = `perspective(1800px) translateX(${-p*8}%) rotateY(${p*30}deg)`; fo = 1 - smooth(.42,.82,p); po = smooth(.38,.8,p); ps = 1.06 - .06*po; }
+      else if (it.mode === 'step') { rowT = `scale(${1 - .38*smooth(0,.9,p)})`; fo = 1 - smooth(.45,.85,p); po = smooth(.4,.85,p); ps = 1.12 - .12*po; }
+      else if (it.mode === 'assemble') {
+        const e = smooth(0,.75,p);
+        it.planes.forEach((pl,i) => { pl.el.style.transform = `translateX(${-it.offs[i]*e}px) scale(${1 + .15*e})`; pl.el.style.opacity = 1 - smooth(.5,.9,p)*(.35 + .65*(i>0)); });
+        fo = 1 - smooth(.6,.95,p); po = smooth(.55,.92,p); ps = .94 + .06*po;
+      }
+      if (it.zoomOnly || it.z > 1.01) {
+        const zx = (0.5 - it.ox) * (it.z - 1) * 115 / it.z, zy = (0.5 - it.oy) * (it.z - 1) * 115 / it.z;
+        rowT += ` scale(${it.z}) translate(${zx}%, ${zy}%)`;
+      }
+      it.row.style.transform = rowT;
+      const front = it.row.parentElement;
+      front.style.opacity = fo * (1 - n);
+      front.style.transform = n > .001 ? `scale(${1 + .6*n})` : '';
+      if (it.photo) { it.photo.style.opacity = po * (1 - n); it.photo.firstElementChild.style.transform = `scale(${ps * (1 + .6*n)})`; }
+      it.detail.style.opacity = n;
+      it.dimg.style.transform = `scale(${1.12 - .12*n})`;
+      it.dimg.style.objectPosition = `${it.ox*100}% ${it.oy*100}%`;
+    });
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "1cde1b831ff942c08d394e0d74f6e7ad"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
